@@ -914,8 +914,8 @@ packages:
     resolution: {integrity: sha512-qOOzS1cBTWYF4BH8fVePDBOO9iptMnGUEZwNc/cMWnTV2nVLZ7VoNWEPHkYczZA0pdoA7dl6e7FL659nX9S2aw==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mira-dex-ts@1.0.21:
-    resolution: {integrity: sha512-kbfdsHwtkI0RGDwn8HAr3X9B/kWipYGcz+HWuWyE3utB5Hz1JFXaiKxX+xi78MA3VGlgLoK3KECZUjJnPbOMxg==}
+  mira-dex-ts@1.0.26:
+    resolution: {integrity: sha512-sgEk4T4hGUsTckc9HkWIqXMlpqNqD18HNeV9Fc2lXHIx4bFdSDo79i+Eb4RjIZTxS4TE9yapyVW4XIuKoRCiNg==}
     peerDependencies:
       fuels: ^0.95.0
 
@@ -2075,14 +2075,14 @@ snapshots:
 
   minipass@7.1.2: {}
 
-  mira-dex-ts@1.0.21(fuels@0.95.0):
+  mira-dex-ts@1.0.26(fuels@0.95.0):
     dependencies:
       fuels: 0.95.0
 
   mira-dex-ts@file:..(fuels@0.95.0):
     dependencies:
       fuels: 0.95.0
-      mira-dex-ts: 1.0.21(fuels@0.95.0)
+      mira-dex-ts: 1.0.26(fuels@0.95.0)
 
   mkdirp@0.5.6:
     dependencies:
